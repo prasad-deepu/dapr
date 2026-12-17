@@ -4,6 +4,7 @@
 config/crd/bases
 
 github.com/
+.slingshot
 
 .vscode
 
